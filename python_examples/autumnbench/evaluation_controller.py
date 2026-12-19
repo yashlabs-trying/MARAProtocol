@@ -20,6 +20,19 @@ from .environment_interfaces_mfp import MARACompositeAutumnMFPServicer
 from .agent import MARARandomAgentServicer
 from .llm_agent import ReactLLMAgentServicer, ReactLLMAgent2, SummaryReactLLMAgent, ReactVLMAgent, UnifiedReactAgent
 from .simple_wm_agent import SimpleWMAgentServicer
+from .phase36_adapter import Phase36AdapterServicer
+from phase37.autumn_adapter import Phase37GridAdapterServicer
+from phase39.full_adapter import FullAuditAdapterServicer
+from phase40.adapter import Phase40AdapterServicer
+from phase42.adapter import Phase42AdapterServicer
+from phase43.adapter import Phase43AdapterServicer
+from phase44.adapter import Phase44AdapterServicer
+from phase45.probe_adapter import Phase45ProbeAdapter
+from phase45.adapter import Phase45AdapterServicer
+from phase46.adapter import Phase46AdapterServicer
+from phase48.adapter import Phase48AdapterServicer
+from phase49.adapter import Phase49AdapterServicer
+from phase51.adapter import Phase51AdapterServicer
 from generated.mara import mara_environment_service_pb2 as env_service_pb2
 from generated.mara import mara_environment_service_pb2_grpc as env_grpc
 
@@ -92,6 +105,19 @@ class EvaluationControllerNoServer:
             "autumn_llm_image_interactive_agent_v1": ReactVLMAgent,
             "autumn_llm_unified_interactive_agent_v1": UnifiedReactAgent,
             "autumn_simple_wm_agent": SimpleWMAgentServicer,
+            "autumn_phase36_adapter": Phase36AdapterServicer,
+            "autumn_phase37_grid_adapter": Phase37GridAdapterServicer,
+            "autumn_full_audit_adapter": FullAuditAdapterServicer,
+            "autumn_phase40_adapter": Phase40AdapterServicer,
+            "autumn_phase42_v1_adapter": Phase42AdapterServicer,
+            "autumn_phase43_adapter": Phase43AdapterServicer,
+            "autumn_phase44_adapter": Phase44AdapterServicer,
+            "autumn_phase45_probe_adapter": Phase45ProbeAdapter,
+            "autumn_phase45_adapter": Phase45AdapterServicer,
+            "autumn_phase46_adapter": Phase46AdapterServicer,
+            "autumn_phase48_adapter": Phase48AdapterServicer,
+            "autumn_phase49_adapter": Phase49AdapterServicer,
+            "autumn_phase51_adapter": Phase51AdapterServicer,
         }
 
         # Initialize rewards for environments that exist

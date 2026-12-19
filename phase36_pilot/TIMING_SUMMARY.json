@@ -1,0 +1,38 @@
+{
+  "official_repo_commit": "d0d4e9251151778415cc5195c5dfb8296a5ded24",
+  "official_runner": "python -m python_examples.autumnbench.run_no_server",
+  "task_manifest_id": "2ARJ7",
+  "task_program": "7WWW9",
+  "env_id": "7WWW9_interactive_mfp",
+  "task_type": "masked_frame_prediction",
+  "manifest_order": "first masked_frame_prediction entry in manifest_public.json",
+  "timing_pilot": true,
+  "exposure_note": "Timing pilot only; public prompt/observation interface inspected for adapter after selection; hidden answer file and .sexp rule source never opened by adapter or learner.",
+  "phase36_commit": "6b918a1",
+  "setup_minutes": 21.86,
+  "task_execution_minutes_runner_launch_to_blocker": 0.20,
+  "task_execution_seconds_runner_launch_to_blocker": 12.09,
+  "environment_open_to_blocker_seconds": 0.001,
+  "total_elapsed_minutes": 22.06,
+  "outcome": "Phase36 UNKNOWN / cannot represent grid and action space before any environment action; stopped at initial observation translation",
+  "environment_actions": 0,
+  "submission_occurred": false,
+  "scoring_completed": false,
+  "completed_task_runtime": "unmeasured",
+  "blockers": [
+    "observation is a 16x16 nested grid/instruction text, not Phase36 scalar observation (<2^53)",
+    "action space has 9 text actions including click [0-15] [0-15], exceeding Phase36 four-label contract"
+  ],
+  "slowest_task_stage": "runner startup/Hydra+protobuf import (~12.09s) before initial observation; environment-open-to-blocker sub-millisecond",
+  "setup_stage_timestamps_approx": {
+    "setup_start_utc": "12:41:14",
+    "repo_ready_utc": "12:45:55",
+    "venv_ready_utc": "12:47:15",
+    "protobuf_stubs_utc": "12:49:25",
+    "dataset_downloaded_utc": "12:50:02",
+    "adapter_fixture_ready_utc": "13:00:41",
+    "task_launch_utc": "13:03:05",
+    "environment_opened_and_blocker_utc": "13:03:17"
+  },
+  "synthetic_fixture_check": "phase36_pilot/fixture_check.json: 4x4 4-action scalar fixture passes (16 bits); 16x16 12-color fixture rejected (1024 bits >53)"
+}

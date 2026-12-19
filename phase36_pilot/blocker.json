@@ -1,0 +1,39 @@
+{
+  "schema": "phase36_autumn_pilot_blocker_v1",
+  "task_id": "2ARJ7",
+  "program": "7WWW9",
+  "env_id": "7WWW9_mfp",
+  "manifest_index": 0,
+  "phase": "initial_observation_translation",
+  "phase36_commit": "6b918a1",
+  "agent_event_epoch": 1797512597.6947,
+  "runner_launch_epoch": 1797512585.605532,
+  "agent_initialize_epoch": 1797512597.694332,
+  "agent_reset_epoch": 1797512597.69444,
+  "environment_actions": 0,
+  "summary": {
+    "observation_kind": "unknown",
+    "grid_size": null,
+    "palette_size": 0,
+    "scalar_bits_estimate": null,
+    "action_count": 9,
+    "action_names": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "click [0-15] [0-15]",
+      "noop",
+      "quit",
+      "go-to-test",
+      "reset"
+    ],
+    "blockers": [
+      "unsupported_observation_format",
+      "action_space_9_actions_exceeds_4_label_contract"
+    ],
+    "parse_note": ""
+  },
+  "blocker": "cannot_represent_grid_or_action_space",
+  "outcome": "Phase36 UNKNOWN before action submission"
+}

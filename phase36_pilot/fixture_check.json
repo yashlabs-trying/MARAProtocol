@@ -1,0 +1,11 @@
+{
+  "fixture_small_4x4_4actions_passes": true,
+  "small_scalar_bits": 16,
+  "small_scalar_value": 23130,
+  "fixture_16x16_12colors_rejected": true,
+  "big_scalar_bits": 1024,
+  "big_reject_reason": "grid_scalar_encoding_exceeds_2^53_contract",
+  "phase36_commit": "6b918a1",
+  "note": "adapter translation contract check before opening AutumnBench task",
+  "elapsed_s": 2e-05
+}

@@ -1,0 +1,12 @@
+{
+  "task_launch_epoch": 1797512585.605532,
+  "task_launch_iso": "2026-12-17T13:03:05Z",
+  "setup_start_epoch": 1797511274.0,
+  "setup_start_iso": "2026-12-17T12:41:14Z",
+  "official_commit": "d0d4e9251151778415cc5195c5dfb8296a5ded24",
+  "official_runner": "python -m python_examples.autumnbench.run_no_server",
+  "task_id": "2ARJ7",
+  "program": "7WWW9",
+  "env_id": "7WWW9_interactive_mfp",
+  "manifest_first_mfp": true
+}

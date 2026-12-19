@@ -1,0 +1,115 @@
+WARNING:matplotlib.font_manager:Matplotlib is building the font cache; this may take a moment.
+INFO:matplotlib.font_manager:Failed to extract font properties from /System/Library/AssetsV2/com_apple_MobileAsset_Font8/de4e264c10748d48b51606d74f29e54e2bed6517.asset/AssetData/OctoberIndia.otf: Can not load face (SFNT font table missing; error code 0x8e)
+INFO:matplotlib.font_manager:Failed to extract font properties from /System/Library/Fonts/SFIndia.ttc: Can not load face (SFNT font table missing; error code 0x8e)
+INFO:matplotlib.font_manager:Failed to extract font properties from /System/Library/Fonts/LastResort.otf: tuple indices must be integers or slices, not str
+INFO:matplotlib.font_manager:Failed to extract font properties from /System/Library/Fonts/Apple Color Emoji.ttc: Could not set the fontsize (invalid pixel size; error code 0x17)
+INFO:matplotlib.font_manager:Failed to extract font properties from /System/Library/AssetsV2/com_apple_MobileAsset_Font8/011c536badf0f714f79394a8c1dfc4b6958ca11d.asset/AssetData/NovemberIndia.otf: Can not load face (SFNT font table missing; error code 0x8e)
+INFO:matplotlib.font_manager:Failed to extract font properties from /System/Library/Fonts/Supplemental/NISC18030.ttf: Could not set the fontsize (invalid pixel size; error code 0x17)
+INFO:matplotlib.font_manager:Failed to extract font properties from /System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc: Can not load face (locations (loca) table missing; error code 0x90)
+INFO:matplotlib.font_manager:generated new fontManager
+[2026-12-17 18:33:17,691][root][INFO] - Running evaluation for {'output_csv': '/Users/harshvardhansinghshekhawat/autumnbench-pilot/phase36_pilot/results.csv', 'data_dir': '/Users/harshvardhansinghshekhawat/autumnbench-pilot/python_examples/autumnbench/example_benchmark', 'llm_provider': 'openrouter', 'model': 'google/gemini-flash-1.5', 'agent': 'autumn_phase36_adapter', 'use_scratchpad': True, 'instruction_type': 'reflection', 'hint': True, 'oracle_seed': None, 'logging_path': '/Users/harshvardhansinghshekhawat/autumnbench-pilot/phase36_pilot/logs', 'max_history_length': -1, 'stack_frames': True, 'skip_frames': False, 'max_interaction_steps': 100, 'max_steps': 501, 'render_mode': 'text', 'seed': 0, 'task_name': 'mfp', 'envs': ['7WWW9'], 'exp_name': 'full_evaluation'} config
+[2026-12-17 18:33:17,691][root][INFO] - Initializing controller with Autumn environments
+Initializing controller
+Environment IDs: ['7WWW9']
+[2026-12-17 18:33:17,691][root][INFO] - Initialized controller: Initialized controller with available environments: ['7WWW9_interactive_mfp'], transitions: dict_keys([]), agent: autumn_phase36_adapter
+[2026-12-17 18:33:17,691][root][INFO] - Starting evaluation
+Starting evaluation with reset=True, max_transitions=100
+[2026-12-17 18:33:17,691][python_examples.autumnbench.evaluation_controller][INFO] - Starting evaluation with reset=True, max_transitions=100
+Reset evaluation state, starting with environment: 7WWW9_interactive_mfp
+[2026-12-17 18:33:17,691][python_examples.autumnbench.evaluation_controller][INFO] - Reset evaluation state, starting with environment: 7WWW9_interactive_mfp
+Current environment before loop: 7WWW9_interactive_mfp
+[2026-12-17 18:33:17,691][python_examples.autumnbench.evaluation_controller][INFO] - Current environment before loop: 7WWW9_interactive_mfp
+Loop conditions: transitions_made=0, max_transitions=100, evaluation_complete=False
+[2026-12-17 18:33:17,691][python_examples.autumnbench.evaluation_controller][INFO] - Loop conditions: transitions_made=0, max_transitions=100, evaluation_complete=False
+Entering main evaluation loop
+[2026-12-17 18:33:17,691][python_examples.autumnbench.evaluation_controller][INFO] - Entering main evaluation loop
+Adding environment to sequence: 7WWW9_interactive_mfp
+Current environment: 7WWW9_interactive_mfp
+[2026-12-17 18:33:17,691][python_examples.autumnbench.evaluation_controller][INFO] - Adding environment to sequence: 7WWW9_interactive_mfp
+Running environment: 7WWW9_interactive_mfp, agent: autumn_phase36_adapter
+[2026-12-17 18:33:17,691][python_examples.autumnbench.evaluation_controller][INFO] - Running environment: 7WWW9_interactive_mfp, agent: autumn_phase36_adapter
+Attempting to run environment: 7WWW9_interactive_mfp
+[2026-12-17 18:33:17,691][python_examples.autumnbench.evaluation_controller][INFO] - Attempting to run environment: 7WWW9_interactive_mfp
+Environment initialized: Interactive Environment initialized: 7WWW9
+Environment map: {'7WWW9_interactive_mfp': None}
+Looking up endpoint for 7WWW9_interactive_mfp
+[2026-12-17 18:33:17,693][python_examples.autumnbench.evaluation_controller][INFO] - Environment initialized: Interactive Environment initialized: 7WWW9
+Resetting environment
+[2026-12-17 18:33:17,693][python_examples.autumnbench.evaluation_controller][INFO] - Resetting environment
+Environment reset successfully
+[2026-12-17 18:33:17,694][python_examples.autumnbench.evaluation_controller][INFO] - Environment reset successfully
+Initializing agent with config: {'llm_provider': 'openrouter', 'llm_model': 'google/gemini-flash-1.5', 'agent': 'autumn_phase36_adapter', 'logging_path': '/Users/harshvardhansinghshekhawat/autumnbench-pilot/phase36_pilot/logs', 'max_history_length': -1, 'stack_frames': True, 'skip_frames': False, 'max_interaction_steps': 100, 'render_mode': 'text', 'seed': 0, 'data_dir': '/Users/harshvardhansinghshekhawat/autumnbench-pilot/python_examples/autumnbench/example_benchmark', 'task_name': 'mfp', 'use_scratchpad': True, 'instruction_type': 'reflection', 'hint': True}
+[2026-12-17 18:33:17,694][python_examples.autumnbench.evaluation_controller][INFO] - Initializing agent with config: {'llm_provider': 'openrouter', 'llm_model': 'google/gemini-flash-1.5', 'agent': 'autumn_phase36_adapter', 'logging_path': '/Users/harshvardhansinghshekhawat/autumnbench-pilot/phase36_pilot/logs', 'max_history_length': -1, 'stack_frames': True, 'skip_frames': False, 'max_interaction_steps': 100, 'render_mode': 'text', 'seed': 0, 'data_dir': '/Users/harshvardhansinghshekhawat/autumnbench-pilot/python_examples/autumnbench/example_benchmark', 'task_name': 'mfp', 'use_scratchpad': True, 'instruction_type': 'reflection', 'hint': True}
+
+
+[Controller] Agent initialized: , id: autumn_phase36_adapter
+[2026-12-17 18:33:17,694][python_examples.autumnbench.evaluation_controller][INFO] - 
+
+[Controller] Agent initialized: , id: autumn_phase36_adapter
+Agent reset successfully
+[2026-12-17 18:33:17,694][python_examples.autumnbench.evaluation_controller][INFO] - Agent reset successfully
+Starting episode loop (max_steps=501)
+[2026-12-17 18:33:17,694][python_examples.autumnbench.evaluation_controller][INFO] - Starting episode loop (max_steps=501)
+Initial observation: Welcome, you are now in the interactive phase, where you can interact with the grid using the available actions.
+During the interactive phase your goal is to act in the environment to understand the underlying rules of the environment. You can reset the environment to it's initial state at any time.
+Understand the environment and the dynamics of the environment well. Once you have understood the environment, you can select 'go-to-test' to go to the test phase.
+After the interactive phase you will be asked to use this knowledge about the environment to answer some questions about it.
+
+Here is the initial state of the grid: 
+[["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "blue", "black", "black", "red", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "blue", "black", "black", "red", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"]]
+[2026-12-17 18:33:17,694][python_examples.autumnbench.evaluation_controller][INFO] - Initial observation: Welcome, you are now in the interactive phase, where you can interact with the grid using the available actions.
+During the interactive phase your goal is to act in the environment to understand the underlying rules of the environment. You can reset the environment to it's initial state at any time.
+Understand the environment and the dynamics of the environment well. Once you have understood the environment, you can select 'go-to-test' to go to the test phase.
+After the interactive phase you will be asked to use this knowledge about the environment to answer some questions about it.
+
+Here is the initial state of the grid: 
+[["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "blue", "black", "black", "red", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "blue", "black", "black", "red", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"], ["black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black", "black"]]
+Step 1/501
+[2026-12-17 18:33:17,694][python_examples.autumnbench.evaluation_controller][INFO] - Step 1/501
+Unexpected error running environment 7WWW9_interactive_mfp: unsupported_observation_format;action_space_9_actions_exceeds_4_label_contract
+Traceback (most recent call last):
+  File "/Users/harshvardhansinghshekhawat/autumnbench-pilot/python_examples/autumnbench/evaluation_controller.py", line 387, in run_environment
+    act_response = agent_stub.Act(
+        agent_pb2.ActRequest(
+            observation=current_observation,
+            reactive_action_space=space_response.
+            reactive_response.action_space), None)
+  File "/Users/harshvardhansinghshekhawat/autumnbench-pilot/python_examples/autumnbench/phase36_adapter.py", line 42, in Act
+    raise Phase36CannotRepresentGrid(';'.join(summary['blockers']))
+python_examples.autumnbench.phase36_adapter.Phase36CannotRepresentGrid: unsupported_observation_format;action_space_9_actions_exceeds_4_label_contract
+[2026-12-17 18:33:17,694][python_examples.autumnbench.evaluation_controller][ERROR] - Unexpected error running environment 7WWW9_interactive_mfp: unsupported_observation_format;action_space_9_actions_exceeds_4_label_contract
+Traceback (most recent call last):
+  File "/Users/harshvardhansinghshekhawat/autumnbench-pilot/python_examples/autumnbench/evaluation_controller.py", line 387, in run_environment
+    act_response = agent_stub.Act(
+        agent_pb2.ActRequest(
+            observation=current_observation,
+            reactive_action_space=space_response.
+            reactive_response.action_space), None)
+  File "/Users/harshvardhansinghshekhawat/autumnbench-pilot/python_examples/autumnbench/phase36_adapter.py", line 42, in Act
+    raise Phase36CannotRepresentGrid(';'.join(summary['blockers']))
+python_examples.autumnbench.phase36_adapter.Phase36CannotRepresentGrid: unsupported_observation_format;action_space_9_actions_exceeds_4_label_contract
+Environment run complete. Reward: 0.0, Terminal condition: error
+[2026-12-17 18:33:17,695][python_examples.autumnbench.evaluation_controller][INFO] - Environment run complete. Reward: 0.0, Terminal condition: error
+Environment reported error: Unexpected error: unsupported_observation_format;action_space_9_actions_exceeds_4_label_contract
+[2026-12-17 18:33:17,695][python_examples.autumnbench.evaluation_controller][ERROR] - Environment reported error: Unexpected error: unsupported_observation_format;action_space_9_actions_exceeds_4_label_contract
+No more transitions available, marking evaluation as complete
+[2026-12-17 18:33:17,695][python_examples.autumnbench.evaluation_controller][INFO] - No more transitions available, marking evaluation as complete
+Evaluation loop finished. Transitions made: 0, evaluation complete: True
+[2026-12-17 18:33:17,695][python_examples.autumnbench.evaluation_controller][INFO] - Evaluation loop finished. Transitions made: 0, evaluation complete: True
+Environment sequence: ['7WWW9_interactive_mfp']
+[2026-12-17 18:33:17,695][python_examples.autumnbench.evaluation_controller][INFO] - Environment sequence: ['7WWW9_interactive_mfp']
+Aggregate reward: 0.0
+[2026-12-17 18:33:17,695][python_examples.autumnbench.evaluation_controller][INFO] - Aggregate reward: 0.0
+[2026-12-17 18:33:17,695][root][INFO] - Evaluation complete, printing results
+
+=== Evaluation Results ===
+Status: Evaluation complete
+Aggregate Reward: 0.0
+
+Environment Rewards:
+  7WWW9_interactive_mfp: {'reward': 0.0, 'interaction_steps': 0, 'test_steps': 0, 'interaction_resets': 0}
+
+Environment Sequence:
+  1. 7WWW9_interactive_mfp
+
+Evaluation Complete: True

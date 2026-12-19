@@ -1,0 +1,9 @@
+- agent=autumn_phase37_grid_adapter
+- envs=[7WWW9]
+- task_name=mfp
+- data_dir=/Users/harshvardhansinghshekhawat/autumnbench-pilot/python_examples/autumnbench/example_benchmark
+- output_csv=/Users/harshvardhansinghshekhawat/autumnbench-pilot/phase37_pilot_retry/results.csv
+- logging_path=/Users/harshvardhansinghshekhawat/autumnbench-pilot/phase37_pilot_retry/logs
+- max_interaction_steps=100
+- render_mode=text
+- seed=0

@@ -1,0 +1,10 @@
+# Official AutumnBench runner commit d0d4e9251151778415cc5195c5dfb8296a5ded24
+# Adapter: phase36_adapter.py registered as autumn_phase36_adapter (local 2-line controller registration only)
+AUTUMN_TASK_START_EPOCH=$(python3 -c "import json;print(json.load(open('phase36_pilot/run_meta.json'))['task_launch_epoch'])") \
+PYTHONPATH="$PWD" ./venv/bin/python -m python_examples.autumnbench.run_no_server \
+  agent=autumn_phase36_adapter 'envs=[7WWW9]' task_name=mfp \
+  data_dir=/Users/harshvardhansinghshekhawat/autumnbench-pilot/python_examples/autumnbench/example_benchmark \
+  output_csv=/Users/harshvardhansinghshekhawat/autumnbench-pilot/phase36_pilot/results.csv \
+  logging_path=/Users/harshvardhansinghshekhawat/autumnbench-pilot/phase36_pilot/logs \
+  max_interaction_steps=100 render_mode=text seed=0 \
+  'hydra.run.dir=/Users/harshvardhansinghshekhawat/autumnbench-pilot/phase36_pilot/hydra_run'
